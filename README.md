@@ -5,7 +5,7 @@
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.5` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
@@ -14,6 +14,23 @@
 ![banner](https://lexis-solutions-apify.fra1.cdn.digitaloceanspaces.com/banners/godaddy-auctions.png)
 
 It's a tool that allows you to **extract data from domain auction listings on godaddy.com**. GoDaddy has a large number of people trying to buy and sell domain names with various levels of experience, and it's a great way to acquire information if you're trying to acquire or sell domains.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `godaddy-auctions-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## What GoDaddy auctions data you can extract?
 
